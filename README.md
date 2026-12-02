@@ -15,7 +15,7 @@
 - 🔬 Currently doing **scientific research (NCKH)** on machine learning and Vietnamese NLP / OCR
 - 🤖 Building **LLM agents, MCP servers and RAG knowledge bases** for real business workflows
 - ⚙️ Background in **backend engineering** (Spring Boot, gRPC, .NET) and mobile (Flutter)
-- 🌱 Always learning: agentic systems, graph-based retrieval (Neo4j), document AI
+- 🌱 Always learning: agentic systems, graph-based retrieval (Neo4j), document AI, ontology
 - 💬 Ask me about: Python, ML pipelines, MCP / LLM tooling, Spring Boot APIs
 
 ---
