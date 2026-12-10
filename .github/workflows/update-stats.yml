@@ -1,0 +1,51 @@
+name: Update GitHub Telemetry Cards
+
+on:
+  schedule:
+    # Refresh daily at 00:00 UTC (07:00 ICT)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate dark theme cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: "Asia/Ho_Chi_Minh"
+          THEME: "github_dark"
+          NAME: "Trần Nhật Phi"
+          AUTO_PUSH: false
+
+      - name: Generate light theme cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: "Asia/Ho_Chi_Minh"
+          THEME: "default"
+          NAME: "Trần Nhật Phi"
+          AUTO_PUSH: false
+
+      - name: Commit updated telemetry SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/github_dark profile-summary-card-output/default
+          if git diff --staged --quiet; then
+            echo "No telemetry changes to commit."
+          else
+            git commit -m "chore(telemetry): refresh daily GitHub summary cards"
+            git push
+          fi

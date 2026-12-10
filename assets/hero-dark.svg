@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" role="img" aria-label="Trần Nhật Phi — AI Systems &amp; Applied ML Engineer">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="18%" cy="15%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.75" y="0.75" width="1118.5" height="278.5" rx="16" fill="url(#bgDark)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1118" height="278" rx="16" fill="url(#dotGridDark)"/>
+  <rect x="1" y="1" width="1118" height="278" rx="16" fill="url(#glowIndigo)"/>
+  <rect x="1" y="1" width="1118" height="278" rx="16" fill="url(#glowCyan)"/>
+
+  <!-- Top accent hairline -->
+  <clipPath id="clipTopDark">
+    <rect x="1" y="1" width="1118" height="278" rx="16"/>
+  </clipPath>
+  <rect x="0" y="0" width="1120" height="3.5" fill="url(#accentTop)" clip-path="url(#clipTopDark)"/>
+
+  <!-- Left Column: Identity & Positioning -->
+  <g>
+    <!-- Status Pill -->
+    <rect x="44" y="36" width="336" height="26" rx="13" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="60" cy="49" r="4" fill="#10b981"/>
+    <circle cx="60" cy="49" r="7" fill="#10b981" opacity="0.22"/>
+    <text x="73" y="53" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">AI SYSTEMS &amp; APPLIED ML · VIETNAM (UTC+7)</text>
+
+    <!-- Display Name -->
+    <text x="44" y="114" class="sans" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">Trần Nhật Phi</text>
+
+    <!-- Role Headline -->
+    <text x="44" y="146" class="sans" font-size="16" font-weight="600" fill="#38bdf8">AI Systems Engineer · Agentic Infrastructure &amp; Document AI</text>
+
+    <!-- Engineering Thesis -->
+    <text x="44" y="179" class="sans" font-size="13.5" fill="#cbd5e1">Architecting deterministic LLM agent workflows, enterprise MCP tooling,</text>
+    <text x="44" y="200" class="sans" font-size="13.5" fill="#cbd5e1">production OCR microservices, and applied ML pipelines — research to scale.</text>
+
+    <!-- Core Capability Pills -->
+    <rect x="44" y="222" width="126" height="25" rx="6" fill="#1e1b4b" stroke="#4338ca" stroke-width="1"/>
+    <text x="107" y="238.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#c7d2fe">Agentic Systems</text>
+
+    <rect x="180" y="222" width="98" height="25" rx="6" fill="#083344" stroke="#0e7490" stroke-width="1"/>
+    <text x="229" y="238.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#a5f3fc">MCP &amp; RAG</text>
+
+    <rect x="288" y="222" width="114" height="25" rx="6" fill="#064e3b" stroke="#047857" stroke-width="1"/>
+    <text x="345" y="238.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#a7f3d0">Document OCR</text>
+
+    <rect x="412" y="222" width="102" height="25" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="463" y="238.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Applied ML</text>
+  </g>
+
+  <!-- Right Column: System Profile Card -->
+  <g>
+    <rect x="650" y="34" width="426" height="212" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#243247" stroke-width="1.3"/>
+
+    <!-- Card Header -->
+    <circle cx="670" cy="52" r="4" fill="#475569"/>
+    <circle cx="684" cy="52" r="4" fill="#475569"/>
+    <circle cx="698" cy="52" r="4" fill="#10b981"/>
+    <text x="714" y="56" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#94a3b8">SYSTEM_PROFILE // @TranNhatPhi</text>
+    <line x1="650" y1="69" x2="1076" y2="69" stroke="#1e293b" stroke-width="1.2"/>
+
+    <!-- Key-Value Specs -->
+    <text x="670" y="96" class="mono" font-size="11" font-weight="600" fill="#64748b">FLAGSHIP</text>
+    <text x="752" y="96" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">Ptechstack (Rust · -88.3% tokens)</text>
+
+    <text x="670" y="124" class="mono" font-size="11" font-weight="600" fill="#64748b">DOMAINS</text>
+    <text x="752" y="124" class="mono" font-size="11.5" fill="#e2e8f0">Agents · MCP · RAG · OCR · Vision</text>
+
+    <text x="670" y="152" class="mono" font-size="11" font-weight="600" fill="#64748b">STACK</text>
+    <text x="752" y="152" class="mono" font-size="11.5" fill="#e2e8f0">Python · Rust · PyTorch · Java · Docker</text>
+
+    <text x="670" y="180" class="mono" font-size="11" font-weight="600" fill="#64748b">ETHOS</text>
+    <text x="752" y="180" class="mono" font-size="11.5" font-weight="600" fill="#34d399">Deterministic · Audited · Production</text>
+
+    <!-- Bottom Highlight Footer inside Card -->
+    <line x1="668" y1="201" x2="1058" y2="201" stroke="#1e293b" stroke-width="1"/>
+    <text x="670" y="226" class="mono" font-size="10.5" fill="#94a3b8">Multi-AI Sync  ·  17-Module MCP  ·  K8s OCR  ·  PR'26 ML</text>
+  </g>
+</svg>

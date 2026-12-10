@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 226" width="1120" height="226" role="img" aria-label="Core Engineering Pillars">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <!-- Pillar 1: Agentic Infrastructure & MCP -->
+  <g>
+    <rect x="0.75" y="0.75" width="354.5" height="224.5" rx="14" fill="#0d1424" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="20" y="0.75" width="84" height="3" rx="1.5" fill="#6366f1"/>
+    <text x="22" y="34" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#818cf8">01 // AGENTIC INFRASTRUCTURE</text>
+    <text x="22" y="60" class="sans" font-size="17" font-weight="700" fill="#f8fafc">LLM Systems &amp; MCP Tooling</text>
+
+    <text x="22" y="92" class="sans" font-size="12.5" fill="#cbd5e1">• Multi-AI Progressive Disclosure compilers</text>
+    <text x="22" y="114" class="sans" font-size="12.5" fill="#cbd5e1">• Enterprise MCP servers &amp; typed tool contracts</text>
+    <text x="22" y="136" class="sans" font-size="12.5" fill="#cbd5e1">• Domain-structured RAG knowledge bases</text>
+    <text x="22" y="158" class="sans" font-size="12.5" fill="#cbd5e1">• Policy engines &amp; isolated Git worktrees</text>
+
+    <line x1="22" y1="181" x2="334" y2="181" stroke="#1e293b" stroke-width="1"/>
+    <text x="22" y="205" class="mono" font-size="11" fill="#94a3b8">Rust · Python · MCP · LangChain · Neo4j</text>
+  </g>
+
+  <!-- Pillar 2: Document AI & Computer Vision -->
+  <g>
+    <rect x="382.75" y="0.75" width="354.5" height="224.5" rx="14" fill="#0d1424" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="402" y="0.75" width="84" height="3" rx="1.5" fill="#06b6d4"/>
+    <text x="404" y="34" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#38bdf8">02 // DOCUMENT AI &amp; VISION</text>
+    <text x="404" y="60" class="sans" font-size="17" font-weight="700" fill="#f8fafc">OCR &amp; Computer Vision</text>
+
+    <text x="404" y="92" class="sans" font-size="12.5" fill="#cbd5e1">• Multi-format invoice OCR microservices</text>
+    <text x="404" y="114" class="sans" font-size="12.5" fill="#cbd5e1">• Vietnamese handwriting recognition (OCR)</text>
+    <text x="404" y="136" class="sans" font-size="12.5" fill="#cbd5e1">• Real-time YOLO / ONNX plate tracking</text>
+    <text x="404" y="158" class="sans" font-size="12.5" fill="#cbd5e1">• Sentinel-1 SAR flood segmentation data</text>
+
+    <line x1="404" y1="181" x2="716" y2="181" stroke="#1e293b" stroke-width="1"/>
+    <text x="404" y="205" class="mono" font-size="11" fill="#94a3b8">PyTorch · PaddleOCR · OpenCV · ONNX</text>
+  </g>
+
+  <!-- Pillar 3: Applied ML & Production Systems -->
+  <g>
+    <rect x="764.75" y="0.75" width="354.5" height="224.5" rx="14" fill="#0d1424" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="784" y="0.75" width="84" height="3" rx="1.5" fill="#10b981"/>
+    <text x="786" y="34" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#34d399">03 // PRODUCTION &amp; RESEARCH</text>
+    <text x="786" y="60" class="sans" font-size="17" font-weight="700" fill="#f8fafc">Applied ML &amp; Backend Systems</text>
+
+    <text x="786" y="92" class="sans" font-size="12.5" fill="#cbd5e1">• Dynamic feature-engineering XGBoost</text>
+    <text x="786" y="114" class="sans" font-size="12.5" fill="#cbd5e1">• Containerized n8n + Python workers</text>
+    <text x="786" y="136" class="sans" font-size="12.5" fill="#cbd5e1">• Spring Boot, gRPC &amp; .NET API services</text>
+    <text x="786" y="158" class="sans" font-size="12.5" fill="#cbd5e1">• Docker, Kubernetes, Redis &amp; PostgreSQL</text>
+
+    <line x1="786" y1="181" x2="1098" y2="181" stroke="#1e293b" stroke-width="1"/>
+    <text x="786" y="205" class="mono" font-size="11" fill="#94a3b8">XGBoost · Docker · Spring Boot · gRPC</text>
+  </g>
+</svg>
